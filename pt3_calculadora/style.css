@@ -1,0 +1,67 @@
+/* Corpo dá página*/
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a4b); /* Cria um fundo em degradê diagonal escuro */
+    color: #fff; 
+    display: flex;
+    flex-direction: column;/* Organiza os elementos em coluna */
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0; 
+}
+
+/*Título Principal*/
+h1 {
+    margin-bottom: 20px;/* Espaço abaixo do título */
+    font-size: 2rem; /* Tamanho da fonte do título */
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff80; /* Efeito de brilho no texto */
+}
+
+/* Parte dos input*/
+input {
+    width: 250px;
+    padding: 10px;
+    margin: 8px;
+    border: none;
+    border-radius: 10px;
+    outline: none; 
+    font-size: 1rem; 
+    background: #333;
+    color: #fff;
+    transition: 0.3s;
+}
+
+/* Efeito ao clicar ou focar no campo */
+input:focus {
+    background: #444;/* Fica um pouco mais claro */
+    box-shadow: 0 0 10px #00ffff80;/* Brilho ciano em volta do campo */
+}
+
+/* BOTÃO */
+button {
+    background: #00ffff;/* Cor de fundo ciano */
+    border: none; /* Sem borda */
+    padding: 10px 20px; /* Tamanho do botão */
+    border-radius: 10px; /* Bordas arredondadas */
+    cursor: pointer; /* Mostra a “mãozinha” ao passar o mouse */
+    font-size: 1rem; /* Tamanho da fonte */
+    color: #000; /* Texto preto para dar um contraste maior*/
+    font-weight: bold; /* Texto em negrito */
+    margin-top: 10px; /* Espaço acima do botão */
+    transition: 0.3s;/* Transição bem leve ao passar o mouse, pra não ficar tão seco/ direto*/
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+    background: #00cccc; /* Fica um pouco mais escuro */
+    transform: scale(1.05); /* Aumenta levemente o tamanho */
+}
+
+/* Mensagem depois que vai te responder/ mensagem de retorno*/
+#resultado {
+    margin-top: 20px; /* Espaço acima da mensagem */
+    font-size: 1.1rem; /* Tamanho um pouco maior para destacar a mensagem */
+    text-align: center; /* Deixa o texto no centro */
+}
